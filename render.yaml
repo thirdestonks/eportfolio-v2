@@ -3,8 +3,8 @@
 # is always revalidated (no stale index.html pointing at old /_nuxt hashes),
 # while the content-hashed assets are cached hard.
 #
-# NOTE: no catch-all SPA rewrite here on purpose — every route is prerendered
-# (index.html + projects/<slug>/index.html), so Render serves them directly.
+# NOTE: no catch-all SPA rewrite here on purpose — the site is a single prerendered
+# page (index.html), so Render serves it directly.
 services:
   - type: web
     name: eportfolio-v2

@@ -6,8 +6,3 @@ export interface Skill {
   category: SkillCategory
   icon: string
 }
-
-export interface SkillFilter {
-  label: string
-  value: SkillCategory | 'all'
-}

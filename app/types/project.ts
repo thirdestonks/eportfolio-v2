@@ -5,11 +5,6 @@ export type ProjectStatus
     | 'PRODUCTION READY'
     | 'DEPLOYED'
 
-export interface ProjectDetailColumn {
-  label: string
-  lines: string[]
-}
-
 export interface ProjectFeature {
   icon: string
   title: string

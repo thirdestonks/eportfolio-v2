@@ -1,13 +1,4 @@
-import type { Skill, SkillFilter } from '~/types'
-
-export const skillFilters: SkillFilter[] = [
-  { label: '[ ALL ]', value: 'all' },
-  { label: '[ FRONTEND ]', value: 'frontend' },
-  { label: '[ BACKEND ]', value: 'backend' },
-  { label: '[ TOOLS ]', value: 'tools' },
-  { label: '[ DEPLOY ]', value: 'deploy' },
-  { label: '[ VERSION ]', value: 'version' },
-]
+import type { Skill } from '~/types'
 
 export const skills: Skill[] = [
   { name: 'HTML5', note: 'markup', category: 'frontend', icon: 'HTML5.svg' },
